@@ -1,6 +1,3 @@
-# Release
-
-
 1. Release RC version
     ```bash
     yarn release --type=rc
