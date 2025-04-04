@@ -1,1 +1,1 @@
-[Processes](./processes/index.md)
+[Processes](/team/processes/index.md)
